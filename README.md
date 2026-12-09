@@ -109,7 +109,7 @@ More work, essays, and four books on applied AI live at [paguire.com/projects](h
 
 </details>
 
-<sub>Refreshed by GitHub Actions on Dec 9, 2026, 23:45 UTC.</sub>
+<sub>Refreshed by GitHub Actions on Dec 9, 2026, 23:57 UTC.</sub>
 <!-- TELEMETRY:END -->
 
 <br>
@@ -126,9 +126,8 @@ More work, essays, and four books on applied AI live at [paguire.com/projects](h
 
 <br><br>
 
-<a href="https://paguire.com/contact/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="Let's build something enduring. Start a conversation at paguire.com/contact">
-</picture></a>
+<a href="https://paguire.com/contact/">
+  <img src="assets/footer.svg" width="100%" alt="Let's build something enduring. Start a conversation at paguire.com/contact">
+</a>
 
 [paguire.com](https://paguire.com) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/Christopher-R-McGuire) &nbsp;/&nbsp; [X](https://twitter.com/crmcguire74) &nbsp;/&nbsp; [YouTube](https://www.youtube.com/@crmcguire1974) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/crmcguire74) &nbsp;/&nbsp; [Threads](https://www.threads.net/@crmcguire74) &nbsp;/&nbsp; [Dribbble](https://dribbble.com/crmcguire74) &nbsp;/&nbsp; [Buy me a coffee](https://www.buymeacoffee.com/crmcguire74)
