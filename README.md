@@ -14,12 +14,10 @@
   <img src="https://www.gitskins.com/api/section/projects?username=crmcguire74&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F1223579%3Fu%3Db3f2eaa626809a0d99266e56a0d402cd8c69b435%26v%3D4" alt="crmcguire74 projects visual" />
 </p>
 
-- [CSS-Responsive-Card](https://github.com/crmcguire74/CSS-Responsive-Card) · ★ 6 — HTML and CSS implementation of a Responsive Card View with hover over and blur effects.
 - [crmcguire74.github.io](https://github.com/crmcguire74/crmcguire74.github.io) · ★ 1 — Christopher R McGuire - Leader of UX and UI Design and Development
 - [MarkFlow](https://github.com/crmcguire74/MarkFlow) · ★ 1 — A Mardown View and Edit Utility Supporting Offline App Mode, format view and markdown view editing.
 - [TronEngaged](https://github.com/crmcguire74/TronEngaged) · ★ 1
-- [thrive-demo-assets](https://github.com/crmcguire74/thrive-demo-assets) · ★ 1 — Thrive Financial Demo Case File
-- [MicrosoftLicenseManager](https://github.com/crmcguire74/MicrosoftLicenseManager) · ★ 1 — Utility that allows a user to select functionality required and the app lists the supporting MS Lice
+
 
 </details>
 
