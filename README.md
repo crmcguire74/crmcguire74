@@ -45,7 +45,7 @@ I spent fourteen years at Citadel building the firm's largest UX/UI frontend tea
 </p>
 <p>
   <a href="https://nexora.paguire.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/nexora-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nexora-dark.png">
     <img src="assets/nexora-light.png" width="49%" alt="Nexora. A precision vector canvas in the browser for diagrams, floorplans, and org charts.">
   </picture></a>
   <a href="https://tronengaged.paguire.com"><picture>
