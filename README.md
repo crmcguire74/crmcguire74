@@ -44,14 +44,13 @@ I spent fourteen years at Citadel building the firm's largest UX/UI frontend tea
   </picture></a>
 </p>
 <p>
-  
   <a href="https://nexora.paguire.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/nexora-dark.png">
     <img src="assets/nexora-light.png" width="49%" alt="Nexora. A precision vector canvas in the browser for diagrams, floorplans, and org charts.">
   </picture></a>
-  <a href="https://paguire.com/projects/modus-ai/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/modus-ai-dark.png">
-    <img src="assets/modus-ai-light.png" width="49%" alt="Nexora. A precision vector canvas in the browser for diagrams, floorplans, and org charts.">
+  <a href="https://tronengaged.paguire.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tron-engaged-dark.png">
+    <img src="assets/tron-engaged-light.png" width="49%" alt="Tron Engaged. Light-cycle arenas rebuilt for desktop browsers and VR headsets. WebXR.">
   </picture></a>
 </p>
 
