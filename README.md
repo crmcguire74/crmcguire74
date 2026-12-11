@@ -35,22 +35,22 @@ I spent fourteen years at Citadel building the firm's largest UX/UI frontend tea
 
 <p>
   <a href="https://thrivefinancial.app"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/thrive-financial-dark.svg">
-    <img src="assets/thrive-financial-light.svg" width="49%" alt="Thrive Financial. Forensic financial analysis for divorce. React, Node.js, Gemini.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/thrive-financial-dark.png">
+    <img src="assets/thrive-financial-light.png" width="49%" alt="Thrive Financial. Forensic financial analysis for divorce. React, Node.js, Gemini.">
   </picture></a>
   <a href="https://paguire.com/projects/modus-ai/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/modus-ai-dark.svg">
-    <img src="assets/modus-ai-light.svg" width="49%" alt="Modus AI. AI interior design for iOS that keeps the furniture you own. React Native, Gemini.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/modus-ai-dark.png">
+    <img src="assets/modus-ai-light.png" width="49%" alt="Modus AI. AI interior design for iOS that keeps the furniture you own. React Native, Gemini.">
   </picture></a>
 </p>
 <p>
   <a href="https://nexora.paguire.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/nexora-dark.svg">
-    <img src="assets/nexora-light.svg" width="49%" alt="Nexora. A precision vector canvas in the browser for diagrams, floorplans, and org charts.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nexora-dark.png">
+    <img src="assets/nexora-light.png" width="49%" alt="Nexora. A precision vector canvas in the browser for diagrams, floorplans, and org charts.">
   </picture></a>
   <a href="https://tronengaged.paguire.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tron-engaged-dark.svg">
-    <img src="assets/tron-engaged-light.svg" width="49%" alt="Tron Engaged. Light-cycle arenas rebuilt for desktop browsers and VR headsets. WebXR.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tron-engaged-dark.png">
+    <img src="assets/tron-engaged-light.png" width="49%" alt="Tron Engaged. Light-cycle arenas rebuilt for desktop browsers and VR headsets. WebXR.">
   </picture></a>
 </p>
 
